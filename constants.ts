@@ -47,4 +47,13 @@ export const GALLERY_PHOTOS: Photo[] = [
 ];
 
 export const BIRTHDAY_MESSAGE = `A double celebration for a double amazing person! 🎂🎄
-Happy Birthday and Merry Christmas! ...`;
+Happy Birthday and Merry Christmas! 
+Happy Birthday and Merry Christmas! It’s not everyone who gets cake, gifts, Christmas food,
+ and birthday attention all on the same day—but if anyone deserves it, it’s you.
+
+I hope your day is full of laughter, warm hugs, good vibes, and the best memories.
+ You’ve been such a great friend, and I’m grateful for every moment, every conversation,
+  and every smile you’ve brought into my life.
+
+May this new age treat you kindly. May you grow, glow, and achieve everything you’re reaching for. 
+Enjoy today—you deserve every bit of joy coming your way. 🌟`;
