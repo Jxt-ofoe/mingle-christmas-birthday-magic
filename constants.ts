@@ -40,11 +40,16 @@ export const GALLERY_PHOTOS: Photo[] = [
   { id: '1', url: '/photos/pic1.jpg', caption: '', theme: 'birthday' },
   { id: '2', url: '/photos/pic2.jpg', caption: '', theme: 'birthday' },
   { id: '3', url: '/photos/pic3.jpg', caption: '', theme: 'birthday' },
-  { id: '4', url: '/photos/pic6.jpg', caption: '', theme: 'birthday' },
+  { id: '4', url: '/photos/pic4.jpg', caption: '', theme: 'birthday' },
   { id: '5', url: '/photos/pic5.jpg', caption: '', theme: 'birthday' },
-  { id: '6', url: '/photos/pic7.jpg', caption: '', theme: 'birthday' },
-  { id: '7', url: '/photos/pic4.jpg', caption: '', theme: 'birthday' },
+  { id: '6', url: '/photos/pic6.jpg', caption: '', theme: 'birthday' },
+  { id: '7', url: '/photos/pic7.jpg', caption: '', theme: 'birthday' },
+  { id: '8', url: '/photos/pic8.jpg', caption: '', theme: 'birthday' },
+  { id: '9', url: '/photos/pic9.jpg', caption: '', theme: 'birthday' },
+  { id: '10', url: '/photos/pic10.jpg', caption: '', theme: 'birthday' },
+  
 ];
+
 
 export const BIRTHDAY_MESSAGE = `A double celebration for a double amazing person! 🎂🎄
 Happy Birthday and Merry Christmas! 
